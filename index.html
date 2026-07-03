@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxuryEstates | Premium Real Estate</title>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html">Luxury<span>Estates</span></a>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="properties.html">Properties</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-buttons">
+            <a href="contact.html" class="btn-primary">Book a Tour</a>
+        </div>
+    </header>
+
+    <!-- Hero Section with Search Filter -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Discover Your Ultimate Luxury Dream Home</h1>
+            <p>Explore the finest selection of premium villas, modern apartments, and exclusive penthouses.</p>
+            
+            <!-- Search Filter Bar -->
+            <div class="search-filter-box">
+                <div class="filter-group">
+                    <label><i class="fa-solid fa-location-dot"></i> Location</label>
+                    <select>
+                        <option value="">Select City</option>
+                        <option value="casablanca">Casablanca</option>
+                        <option value="marrakech">Marrakech</option>
+                        <option value="tangier">Tangier</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label><i class="fa-solid fa-house"></i> Property Type</label>
+                    <select>
+                        <option value="">Select Type</option>
+                        <option value="villa">Luxury Villa</option>
+                        <option value="apartment">Modern Apartment</option>
+                        <option value="penthouse">Penthouse</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label><i class="fa-solid fa-money-bill-wave"></i> Price Range</label>
+                    <select>
+                        <option value="">Select Price</option>
+                        <option value="range1">$500k - $1M</option>
+                        <option value="range2">$1M - $3M</option>
+                        <option value="range3">$3M+</option>
+                    </select>
+                </div>
+                <button class="btn-search"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section class="featured-section">
+        <div class="section-header">
+            <h2>Our Featured Luxury Properties</h2>
+            <p>Handpicked premium residences available for sale right now.</p>
+        </div>
+
+        <div class="properties-grid">
+            <!-- Property Card 1 -->
+            <div class="property-card">
+                <div class="property-image">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1200" alt="Luxury Villa">
+                    <span class="badge">For Sale</span>
+                </div>
+                <div class="property-info">
+                    <h3>The Golden Crest Villa</h3>
+                    <p class="location"><i class="fa-solid fa-location-dot"></i> California, Casablanca</p>
+                    <div class="specs">
+                        <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+                        <span><i class="fa-solid fa-bath"></i> 6 Baths</span>
+                        <span><i class="fa-solid fa-maximize"></i> 450 m²</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price">$1,850,000</span>
+                        <a href="property-details.html" class="btn-secondary">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property Card 2 -->
+            <div class="property-card">
+                <div class="property-image">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1200" alt="Modern Penthouse">
+                    <span class="badge">For Sale</span>
+                </div>
+                <div class="property-info">
+                    <h3>Sunset Horizon Penthouse</h3>
+                    <p class="location"><i class="fa-solid fa-location-dot"></i> Hivernage, Marrakech</p>
+                    <div class="specs">
+                        <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                        <span><i class="fa-solid fa-bath"></i> 4 Baths</span>
+                        <span><i class="fa-solid fa-maximize"></i> 280 m²</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price">$920,000</span>
+                        <a href="property-details.html" class="btn-secondary">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="noResultsMessage" style="display: none; text-align: center; padding: 40px; color: var(--text-muted); font-size: 18px;">
+            <i class="fa-solid fa-house-crack" style="color: var(--primary-gold); font-size: 40px; display: block; margin-bottom: 15px;"></i>
+            No luxury properties match your criteria. Please try another filter.
+        </div>
+    </section>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

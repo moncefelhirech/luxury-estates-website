@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | LuxuryEstates</title>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html">Luxury<span>Estates</span></a>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="properties.html">Properties</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+        <div class="nav-buttons">
+            <a href="contact.html" class="btn-primary">Book a Tour</a>
+        </div>
+    </header>
+
+    <!-- Contact Page Layout -->
+    <main class="contact-container">
+        <div class="contact-layout">
+            
+            <!-- Left Side: Get in Touch Info -->
+            <section class="contact-info-side">
+                <h1>Get In Touch With Us</h1>
+                <p>Have questions about a property or want to list yours? Our luxury real estate experts are here to assist you 24/7.</p>
+                
+                <div class="contact-methods">
+                    <div class="method-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+212 522 00 00 00</p>
+                        </div>
+                    </div>
+                    <div class="method-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>contact@luxuryestates.com</p>
+                        </div>
+                    </div>
+                    <div class="method-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Visit HQ</h4>
+                            <p>Boulevard d'Anfa, Casablanca, Morocco</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Side: Interactive Message Form -->
+            <section class="contact-form-side">
+                <div class="message-card">
+                    <h2>Send A Message</h2>
+                    <form class="message-form">
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label>First Name</label>
+                                <input type="text" placeholder="Moncef" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Last Name</label>
+                                <input type="text" placeholder="El" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="name@example.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Your Message</label>
+                            <textarea rows="5" placeholder="Tell us about your dream property..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit-message">Send Message</button>
+                    </form>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
